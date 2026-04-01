@@ -83,12 +83,12 @@ h1,h2,h3,h4 { font-family: var(--font-heading); font-weight: 700; }
     border-radius: 8px; padding: 4px 9px; font-size: 1rem; color: #fff;
     box-shadow: 0 4px 15px var(--primary-glow);
 }
-.logo-ship { font-weight: 400; color: rgba(255,255,255,0.65); }
+.logo-ship { font-weight: 800; color: rgba(255,255,255,0.85); }
 .nav-links { display: flex; gap: 2.5rem; list-style: none; position: absolute; left: 50%; transform: translateX(-50%); }
-.nav-links a { color: rgba(255,255,255,0.6); text-decoration: none; font-size: 0.9rem; font-weight: 500; transition: color 0.25s; letter-spacing: 0.3px; }
+.nav-links a { color: rgba(255,255,255,0.85); text-decoration: none; font-size: 0.9rem; font-weight: 700; transition: color 0.25s; letter-spacing: 0.3px; }
 .nav-links a:hover { color: #fff; }
 .nav-right { display: flex; align-items: center; gap: 2rem; }
-.nav-login { color: rgba(255,255,255,0.7); text-decoration: none; font-weight: 500; font-size: 0.9rem; transition: color 0.2s; }
+.nav-login { color: rgba(255,255,255,0.85); text-decoration: none; font-weight: 700; font-size: 0.9rem; transition: color 0.2s; }
 .nav-login:hover { color: #fff; }
 
 /* ─── BUTTONS ────────────────────────────────────── */
@@ -151,17 +151,31 @@ h1,h2,h3,h4 { font-family: var(--font-heading); font-weight: 700; }
     font-size: 0.8rem; font-weight: 700; letter-spacing: 4px;
     text-transform: uppercase; margin-bottom: 1.5rem;
     display: inline-flex; align-items: center; gap: 0.75rem;
+    animation: fadeInUp 0.8s cubic-bezier(0.16, 1, 0.3, 1) both;
+    animation-delay: 0.2s;
 }
 .hero-eyebrow::before { content: ''; display: block; width: 30px; height: 2px; background: var(--gold); }
-.hero-title { font-size: 4.75rem; line-height: 1.05; color: #fff; font-weight: 800; margin-bottom: 2rem; letter-spacing: -2px; }
+.hero-title { 
+    font-size: 4.75rem; line-height: 1.05; color: #fff; font-weight: 800; margin-bottom: 2rem; letter-spacing: -2px; 
+    animation: fadeInUp 0.8s cubic-bezier(0.16, 1, 0.3, 1) both;
+    animation-delay: 0.4s;
+}
 .hero-title .teal { color: var(--teal); }
 .hero-title .gold-text { color: var(--gold-light); }
-.hero-desc { font-size: 1.15rem; color: rgba(255,255,255,0.7); max-width: 480px; line-height: 1.75; margin-bottom: 3rem; }
-.hero-cta-row { display: flex; gap: 1.25rem; flex-wrap: wrap; }
+.hero-desc { 
+    font-size: 1.15rem; color: rgba(255,255,255,0.7); max-width: 480px; line-height: 1.75; margin-bottom: 3rem; 
+    animation: fadeInUp 0.8s cubic-bezier(0.16, 1, 0.3, 1) both;
+    animation-delay: 0.6s;
+}
+.hero-cta-row { 
+    display: flex; gap: 1.25rem; flex-wrap: wrap; 
+    animation: fadeInUp 0.8s cubic-bezier(0.16, 1, 0.3, 1) both;
+    animation-delay: 0.8s;
+}
 
 /* ─── PARTNERS MARQUEE ──────────────────────────── */
 .partners {
-    padding: 50px 0;
+    padding: 20px 0;
     background: #ffffff;
     border-top: 1px solid #f1f5f9;
     border-bottom: 1px solid #f1f5f9;
@@ -207,7 +221,7 @@ h1,h2,h3,h4 { font-family: var(--font-heading); font-weight: 700; }
 .highlight-teal    { color: var(--teal); }
 
 /* ─── SERVICES — Dark section ───────────────────── */
-.services { padding: 120px 0; background: var(--bg-obsidian); }
+.services { padding: 40px 0 80px 0; background: var(--bg-obsidian); }
 .services-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5rem; }
 .service-card {
     background: var(--glass);
@@ -231,7 +245,7 @@ h1,h2,h3,h4 { font-family: var(--font-heading); font-weight: 700; }
 .service-card:hover p { color: var(--text-primary); }
 
 /* ─── HOW IT WORKS — Light section ─────────────── */
-.how-it-works { padding: 120px 0; background: var(--bg-ivory); }
+.how-it-works { padding: 40px 0 80px 0; background: var(--bg-ivory); }
 .how-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 7rem; align-items: center; }
 .how-text .section-tag { background: rgba(255,122,24,0.1); color: var(--primary); border-color: rgba(255,122,24,0.2); }
 .how-text .section-tag { display: inline-block; }
@@ -283,7 +297,7 @@ h1,h2,h3,h4 { font-family: var(--font-heading); font-weight: 700; }
 .stat-label { color: var(--text-secondary); font-size: 0.8rem; letter-spacing: 2px; text-transform: uppercase; margin-top: 0.75rem; }
 
 /* ─── DIGITAL MARKETING — Clean Light (matches Process style) ─── */
-.dm-section { padding: 120px 0; background: #ffffff; color: var(--text-dark); }
+.dm-section { padding: 40px 0 80px 0; background: #ffffff; color: var(--text-dark); }
 .dm-section h2, .dm-section h3, .dm-section h4 { color: var(--text-dark); }
 .dm-section p { color: #4b5563; }
 .dm-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 6rem; align-items: center; }
@@ -307,7 +321,7 @@ h1,h2,h3,h4 { font-family: var(--font-heading); font-weight: 700; }
 .dm-card p { color: #4b5563; font-size: 0.93rem; line-height: 1.65; font-weight: 500; }
 
 /* ─── DROPSHIPPING — Warm Ivory (identical structure, different bg) ─── */
-.ds-section { padding: 120px 0; background: var(--bg-ivory); color: var(--text-dark); }
+.ds-section { padding: 40px 0 80px 0; background: var(--bg-ivory); color: var(--text-dark); }
 .ds-section h2, .ds-section h3, .ds-section h4 { color: var(--text-dark); }
 .ds-section p { color: #4b5563; }
 .ds-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 6rem; align-items: center; }
@@ -320,7 +334,7 @@ h1,h2,h3,h4 { font-family: var(--font-heading); font-weight: 700; }
 }
 
 /* ─── TESTIMONIALS — Dark Luxury Scroll ─────────── */
-.testimonials { padding: 120px 0; background: var(--bg-obsidian); overflow: hidden; }
+.testimonials { padding: 40px 0 80px 0; background: var(--bg-obsidian); overflow: hidden; }
 .testi-track {
     display: flex;
     gap: 1.5rem;
@@ -379,7 +393,7 @@ h1,h2,h3,h4 { font-family: var(--font-heading); font-weight: 700; }
 .cta-buttons { display: flex; justify-content: center; gap: 1.5rem; flex-wrap: wrap; }
 
 /* ─── TRUST ──────────────────────────────────────── */
-.trust { padding: 80px 0; background: var(--bg-coal); text-align: center; }
+.trust { padding: 30px 0 60px 0; background: var(--bg-coal); text-align: center; }
 .trust-list { display: flex; justify-content: center; gap: 4rem; flex-wrap: wrap; margin: 3rem 0; }
 .trust-item {
     font-weight: 600; color: var(--teal); font-size: 0.95rem;
@@ -437,6 +451,17 @@ h1,h2,h3,h4 { font-family: var(--font-heading); font-weight: 700; }
 @keyframes scrollTestimonials {
     0% { transform: translateX(0); }
     100% { transform: translateX(-50%); }
+}
+
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(40px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
 }
 
 /* ─── ENHANCED RESPONSIVE SYSTEM (OS SCALING & DPI) ─── */
